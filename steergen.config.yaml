@@ -1,0 +1,26 @@
+projectRoot: steering/project
+generationRoot: .
+activeProfiles: []
+targets: []
+registeredTargets:
+- kiro
+- speckit
+templatePackVersion:
+templatePack:
+rulesPacks:
+# aabs/steering-rules v1.0.0 (commit 8ab5486d638358f9bc8b5efff16d1ce5a1d856e2)
+- source: github:aabs/steering-rules
+  ref: v1.0.0
+  path: csharp-14
+# aabs/steering-rules v1.0.0 (commit 8ab5486d638358f9bc8b5efff16d1ce5a1d856e2)
+- source: github:aabs/steering-rules
+  ref: v1.0.0
+  path: dotnet-performance
+# aabs/steering-rules v1.0.0 (commit 8ab5486d638358f9bc8b5efff16d1ce5a1d856e2)
+- source: github:aabs/steering-rules
+  ref: v1.0.0
+  path: testing
+# aabs/steering-rules v1.0.0 (commit 8ab5486d638358f9bc8b5efff16d1ce5a1d856e2)
+- source: github:aabs/steering-rules
+  ref: v1.0.0
+  path: arch-baseline

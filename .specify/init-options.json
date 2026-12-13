@@ -1,9 +1,9 @@
 {
-  "ai": "copilot",
+  "ai": "kiro-cli",
   "ai_commands_dir": null,
-  "ai_skills": false,
   "here": true,
+  "integration": "kiro-cli",
   "preset": null,
   "script": "sh",
-  "speckit_version": "0.3.0"
+  "speckit_version": "1.5.0"
 }

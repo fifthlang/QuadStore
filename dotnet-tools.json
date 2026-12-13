@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "isRoot": true,
+  "tools": {
+    "aabs.steergen": {
+      "version": "0.3.4-preview3",
+      "commands": [
+        "steergen"
+      ],
+      "rollForward": false
+    }
+  }
+}

@@ -353,3 +353,6 @@ src/TripleStore.Core/trig-grammar/TrigLexer.tokens
 src/TripleStore.Core/trig-grammar/TrigParser.interp
 src/TripleStore.Core/trig-grammar/TrigParser.tokens
 benchmark_output.txt
+
+# Agent-generated review and feedback reports (local only)
+.kiro/agent-feedback/
