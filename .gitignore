@@ -356,3 +356,7 @@ benchmark_output.txt
 
 # Agent-generated review and feedback reports (local only)
 .kiro/agent-feedback/
+
+# Benchmark datasets and results (generated, never committed)
+.benchmark-data/
+benchmark-results/

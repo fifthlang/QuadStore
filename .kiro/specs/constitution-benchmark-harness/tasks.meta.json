@@ -1,0 +1,811 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Confirm the LUBM and BSBM generators": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141024499
+      },
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141070851
+      },
+      {
+        "executionId": "8ac0501e-252c-4ef3-a5d0-11b809f4d625",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797197677500
+      }
+    ],
+    "1.2 Confirm that the Store loader accepts N-Triples": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141024894
+      },
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141072612
+      },
+      {
+        "executionId": "8ac0501e-252c-4ef3-a5d0-11b809f4d625",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797197670300
+      }
+    ],
+    "1.3 Confirm host metadata fields in BenchmarkDotNet 0.14.0": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141025284
+      },
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141074780
+      },
+      {
+        "executionId": "8ac0501e-252c-4ef3-a5d0-11b809f4d625",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797197670761
+      }
+    ],
+    "1.4 Checkpoint: spike results reviewed": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141025624
+      }
+    ],
+    "2.1 Create the `TripleStore.Benchmarks.Gate` class library": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141025879
+      },
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141077371
+      },
+      {
+        "executionId": "8ac0501e-252c-4ef3-a5d0-11b809f4d625",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797197671100
+      }
+    ],
+    "2.2 Create the `TripleStore.Benchmarks.Datasets` console project": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141026208
+      }
+    ],
+    "2.3 Create the `TripleStore.Benchmarks.Tests` xUnit project": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141026656
+      }
+    ],
+    "2.4 Update `.gitignore` for generated data and results": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141026942
+      },
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141079012
+      },
+      {
+        "executionId": "8ac0501e-252c-4ef3-a5d0-11b809f4d625",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797197671526
+      }
+    ],
+    "3.1 Write property test for the threshold comparison rule": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141027193
+      }
+    ],
+    "3.2 Implement `Compare`": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141027369
+      }
+    ],
+    "3.3 Write property test for the two-measurement decision": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141027603
+      }
+    ],
+    "3.4 Implement `Decide`": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141027890
+      }
+    ],
+    "3.5 Write property test for the median": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141028759
+      }
+    ],
+    "3.6 Implement `Median`": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141029435
+      }
+    ],
+    "4.1 Write property test for budget checks": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141029624
+      }
+    ],
+    "4.2 Implement the budget model and `CheckBudget`": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141029950
+      }
+    ],
+    "4.3 Write property test for hardware fingerprints": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141030269
+      }
+    ],
+    "4.4 Implement the fingerprint and `CheckFingerprint`": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141030537
+      }
+    ],
+    "4.5 Write property test for environment completeness": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141030705
+      }
+    ],
+    "4.6 Implement `EnvironmentMetadataValidator`": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141031109
+      }
+    ],
+    "5.1 Write property test for report round-trip": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141031322
+      }
+    ],
+    "5.2 Implement the report model and serializer": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141031641
+      }
+    ],
+    "5.3 Write property test for gate evaluation": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141031952
+      }
+    ],
+    "5.4 Implement `Evaluate`": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141032164
+      }
+    ],
+    "5.5 Checkpoint: policy library complete": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141032437
+      }
+    ],
+    "6.1 Write property test for the catalogue round-trip": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141032697
+      }
+    ],
+    "6.2 Implement `QueryCatalogueTable` parse and render": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141032877
+      }
+    ],
+    "6.3 Write example tests for `QueryEngineCapabilities`": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141033166
+      }
+    ],
+    "6.4 Declare `QueryEngineCapabilities`": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141033418
+      }
+    ],
+    "6.5 Write property test for query classification": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141033659
+      }
+    ],
+    "6.6 Implement the classifier with dotNetRDF": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141033974
+      }
+    ],
+    "7.1 Author the Skewed query set": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141034296
+      }
+    ],
+    "7.2 Author the LUBM query set": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141034574
+      }
+    ],
+    "7.3 Author the BSBM query set": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141034857
+      }
+    ],
+    "7.4 Generate the Query Catalogue": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141035052
+      }
+    ],
+    "7.5 Record expected row counts": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141035241
+      }
+    ],
+    "7.6 Write the catalogue consistency test": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141035526
+      }
+    ],
+    "7.7 Checkpoint: catalogue consistent": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141035820
+      }
+    ],
+    "8.1 Write property test for generator determinism and prefix": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141036161
+      }
+    ],
+    "8.2 Implement the SplitMix64 PRNG and the Zipf sampler": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141036396
+      }
+    ],
+    "8.3 Implement the Skewed generator and the probe file": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141036626
+      }
+    ],
+    "8.4 Write example tests for the probe expected counts": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141036836
+      }
+    ],
+    "8.5 Write property test for exact-count truncation": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141037094
+      }
+    ],
+    "8.6 Implement `Truncate`": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141037277
+      }
+    ],
+    "8.7 Write property test for digest verification": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141037528
+      }
+    ],
+    "8.8 Implement `Verify`": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141037837
+      }
+    ],
+    "9.1 Write example tests for scale resolution and the command surface": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141038122
+      }
+    ],
+    "9.2 Implement the command surface and the idempotent fast path": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141038545
+      }
+    ],
+    "9.3 Write example tests for atomic writes and rollback": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141038833
+      }
+    ],
+    "9.4 Implement atomic writes and rollback": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141039090
+      }
+    ],
+    "9.5 Write example tests for the external generator path": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141039421
+      }
+    ],
+    "9.6 Implement the LUBM and BSBM adapters": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141039641
+      }
+    ],
+    "9.7 Write integration test for dataset reproducibility at 1M": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141039996
+      }
+    ],
+    "9.8 Record the manifests": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141040328
+      }
+    ],
+    "9.9 Checkpoint: datasets reproducible": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141040592
+      }
+    ],
+    "9.10 Generate and record the 10M datasets": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141040902
+      }
+    ],
+    "10.1 Write example tests for configuration binding": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141041144
+      }
+    ],
+    "10.2 Create `benchmark-config.json` and the options binding": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141041424
+      }
+    ],
+    "10.3 Replace the hard-coded Benchmark Run entry point": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141041819
+      }
+    ],
+    "10.4 Write example tests for the watchdog": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141042078
+      }
+    ],
+    "10.5 Implement the watchdog": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141042475
+      }
+    ],
+    "10.6 Implement the environment collector": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141042773
+      }
+    ],
+    "10.7 Implement the report writer": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141043067
+      }
+    ],
+    "10.8 Write example tests for per-Scale job settings": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141043376
+      }
+    ],
+    "10.9 Checkpoint: the runner writes a report locally": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141043809
+      }
+    ],
+    "11.1 Implement `CoreOperationBenchmarks` for load, point lookup, pattern scan, and join": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141044213
+      }
+    ],
+    "11.2 Add the pre-timing checks to the Core Operations": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141044460
+      }
+    ],
+    "11.3 Write example tests for the query list and the rewrite path": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141044730
+      }
+    ],
+    "11.4 Implement the query list and the per-Scale filters": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141045113
+      }
+    ],
+    "11.5 Write example tests for the concurrency harness": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141045459
+      }
+    ],
+    "11.6 Implement the concurrency budget harness": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141045829
+      }
+    ],
+    "11.7 Checkpoint: Core Operations and concurrency run at 1M": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141046161
+      }
+    ],
+    "11.8 Write example tests for query-set eligibility": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141046485
+      }
+    ],
+    "11.9 Implement `QuerySetBenchmarks` for LUBM, BSBM, and Skewed queries": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141046786
+      }
+    ],
+    "11.10 Checkpoint: query set runs at 1M": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141047060
+      }
+    ],
+    "11.11 Optional: smoke-test the concurrency harness at 10M": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141047240
+      }
+    ],
+    "12.1 Implement gate-mode orchestration": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141047613
+      }
+    ],
+    "12.2 Write example tests for gate orchestration": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141047996
+      }
+    ],
+    "12.3 Create `.github/workflows/benchmark.yml`": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141048353
+      }
+    ],
+    "12.4 Write example tests for the workflow definition": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141048649
+      }
+    ],
+    "12.5 Checkpoint: the gate runs end to end at 1M in a pull request": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141049055
+      }
+    ],
+    "13.1 Move the existing Performance Documentation": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141049353
+      }
+    ],
+    "13.2 Write the file-naming and location checks": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141049800
+      }
+    ],
+    "13.3 Write the Constitution reference check": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141050180
+      }
+    ],
+    "13.4 Write the new performance documents": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141050633
+      }
+    ],
+    "13.5 Write the budget register scaffold and its tests": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141050925
+      }
+    ],
+    "13.6 Write the parse checks for the register and manifest": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141051270
+      }
+    ],
+    "14.1 Run the pilot stability study": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141051605
+      }
+    ],
+    "14.2 Checkpoint: pilot stability decision": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141051972
+      }
+    ],
+    "14.3 Promote the 1M baseline and set the 1M budgets": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141052225
+      }
+    ],
+    "14.4 Measure the 1M concurrency budgets": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141052639
+      }
+    ],
+    "14.5 Measure peak working set at 1M": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141052895
+      }
+    ],
+    "14.6 Run the 10M and 100M baselines on the dedicated machine": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141053155
+      }
+    ],
+    "14.7 Set the 10M and 100M budgets": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141053624
+      }
+    ],
+    "14.8 Write the budget result check": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141053890
+      }
+    ],
+    "14.9 Write the measured values into the configuration": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141054189
+      }
+    ],
+    "14.10 Optional: check for fleet drift on a second hosted runner type": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141054445
+      }
+    ],
+    "15.1 Write the inventory test (test first)": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141054834
+      }
+    ],
+    "15.2 Measure the current warnings and format state (manual)": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141055092
+      }
+    ],
+    "15.3 Enable the settings in every existing project": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141055442
+      }
+    ],
+    "15.4 Make the solution format-clean": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141055861
+      }
+    ],
+    "15.5 Add the format check to the publish workflow": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141056160
+      }
+    ],
+    "15.6 Checkpoint: repository-wide compliance passes": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141056525
+      }
+    ],
+    "16.1 Run the deliberate 15% slowdown acceptance check (manual)": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141056786
+      }
+    ],
+    "16.2 Confirm that the dataset command works from a clean checkout (manual)": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141057159
+      }
+    ],
+    "16.3 Confirm the solution builds and its existing tests pass": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141057532
+      }
+    ],
+    "16.4 Confirm that each budget and baseline is current": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141057909
+      }
+    ],
+    "16.5 Checkpoint: M0 complete (manual)": [
+      {
+        "executionId": "8d4fead9-d0d1-4112-83ad-b3a16858502c",
+        "chatSessionId": "sess_d2923ca9-0e87-45ed-9da1-9f71a7fa5006",
+        "timestamp": 1797141058211
+      }
+    ]
+  }
+}
